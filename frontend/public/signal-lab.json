@@ -5,8 +5,8 @@
     "A": 17
   },
   "daily_observations": 17,
-  "matured_outcome_rows": 84,
-  "pending_outcomes": 1,
+  "matured_outcome_rows": 85,
+  "pending_outcomes": 0,
   "horizons": {},
   "cutoff": "2026-10-15T21:00:00+00:00",
   "A": {
@@ -52,13 +52,13 @@
         "ci95_positive_rate": null
       },
       "20": {
-        "n": 16,
-        "positive_rate": 0.125,
-        "mean_return_pct": -10.633944918580864,
-        "median_return_pct": -12.184574937009902,
+        "n": 17,
+        "positive_rate": 0.11764705882352941,
+        "mean_return_pct": -10.835575262099981,
+        "median_return_pct": -12.75786866075398,
         "best_return_pct": 12.031514118221299,
         "worst_return_pct": -29.282587955468344,
-        "mean_abs_return_pct": 13.221106245101174,
+        "mean_abs_return_pct": 13.270550628236743,
         "ci95_positive_rate": null
       }
     },
@@ -104,13 +104,13 @@
         "ci95_positive_rate": null
       },
       "20": {
-        "n": 5,
+        "n": 6,
         "positive_rate": 0.0,
-        "mean_return_pct": -20.267723193526642,
-        "median_return_pct": -22.10493362736886,
+        "mean_return_pct": -19.233379454339843,
+        "median_return_pct": -18.083297192887354,
         "best_return_pct": -12.86867512256511,
         "worst_return_pct": -29.282587955468344,
-        "mean_abs_return_pct": 20.267723193526642,
+        "mean_abs_return_pct": 19.233379454339843,
         "ci95_positive_rate": null
       }
     },
@@ -209,13 +209,13 @@
           "ci95_positive_rate": null
         },
         "20": {
-          "n": 1,
+          "n": 2,
           "positive_rate": 0.0,
-          "mean_return_pct": -15.673936756286523,
-          "median_return_pct": -15.673936756286523,
-          "best_return_pct": -15.673936756286523,
+          "mean_return_pct": -14.867798757346185,
+          "median_return_pct": -14.867798757346185,
+          "best_return_pct": -14.061660758405846,
           "worst_return_pct": -15.673936756286523,
-          "mean_abs_return_pct": 15.673936756286523,
+          "mean_abs_return_pct": 14.867798757346185,
           "ci95_positive_rate": null
         }
       },
@@ -362,5 +362,5 @@
     }
   },
   "outcomes_filled_this_run": 1,
-  "generated_at": "2026-12-03T15:49:57.447097+00:00"
+  "generated_at": "2026-12-17T18:23:01.550164+00:00"
 }
