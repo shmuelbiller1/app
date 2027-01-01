@@ -1,107 +1,107 @@
 {
   "A:DIG": {
-    "score": 8.7,
-    "last_seen": 1798749166.8488557,
+    "score": 10.8,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:ERX": {
-    "score": 8.3,
-    "last_seen": 1798749166.8488557,
+    "score": 8.9,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:GUSH": {
-    "score": 4.6,
-    "last_seen": 1798749166.8488557,
+    "score": 5.4,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:TZA": {
-    "score": 17.0,
-    "last_seen": 1798749166.8488557,
+    "score": 17.5,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:UCO": {
-    "score": 5.4,
-    "last_seen": 1798749166.8488557,
+    "score": 5.7,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:FAS": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:BOIL": {
-    "score": 3.3,
-    "last_seen": 1798749166.8488557,
+    "score": 2.5,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:SDOW": {
-    "score": 1.0,
-    "last_seen": 1798749166.8488557,
+    "score": 1.2,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:NUGT": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:FAZ": {
     "score": 0.9,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:SCO": {
-    "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "score": 0.1,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:YINN": {
-    "score": 18.3,
-    "last_seen": 1798749166.8488557,
+    "score": 18.5,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:ERY": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:DRIP": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:DUST": {
-    "score": 10.1,
-    "last_seen": 1798749166.8488557,
+    "score": 11.6,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:KOLD": {
-    "score": 29.4,
-    "last_seen": 1798749166.8488557,
+    "score": 28.4,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:TNA": {
-    "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "score": 0.4,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:UDOW": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:YANG": {
-    "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "score": 0.2,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:DFEN": {
-    "score": 0.4,
-    "last_seen": 1798749166.8488557,
+    "score": 1.4,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   },
   "A:DUG": {
     "score": 0.0,
-    "last_seen": 1798749166.8488557,
+    "last_seen": 1798836478.3055205,
     "above_threshold": false
   }
 }
